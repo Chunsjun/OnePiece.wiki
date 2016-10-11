@@ -1,1 +1,1 @@
-* 헷갈린다. 
+<https://github.com/Chunsjun/OnePiece.wiki.git>
