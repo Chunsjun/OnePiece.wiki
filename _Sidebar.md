@@ -19,4 +19,7 @@
 <h2>커뮤니케이션</h2>
 * 
 * 
-
+<br>
+<h2>선문대학교</h2>
+* <a href="http://lms.sunmoon.ac.kr/ilos/main/main_form.acl">선문대 e-강의동</a><br>
+* 
