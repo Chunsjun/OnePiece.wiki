@@ -1,3 +1,3 @@
 # OnePiece조 일정
-<a href="https://github.com/Chunsjun/OnePiece/wiki/%EC%B2%9C%EC%84%B1%EC%A4%80-%EC%9D%BC%EC%A0%95">천성준 일정</a>
+<a href="https://github.com/Chunsjun/OnePiece/wiki/%EC%B2%9C%EC%84%B1%EC%A4%80-%EC%9D%BC%EC%A0%95">천성준 일정</a><br>
 <a href="https://github.com/Chunsjun/OnePiece/wiki/*%EC%8A%B9%EC%9A%B0%EC%9D%BC%EC%A0%95">고승우 일정</a>
