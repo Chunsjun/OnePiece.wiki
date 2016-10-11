@@ -4,6 +4,7 @@
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EB%B0%B1%EC%A3%BC%ED%98%84-%EC%9D%BC%EC%A0%95">백주현 일정</a><br>
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EB%AC%B8%EB%B3%B4%ED%98%84-%EC%9D%BC%EC%A0%95">문보현 일정</a><br>
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EB%A3%A8%EC%B9%B4%EC%8A%A4-%EC%9D%BC%EC%A0%95">루카스 일정</a><br>
+* <a href="">한명결석임?</a><br>
 <h2>정보공유</h2>
 * 
 * 
