@@ -1,7 +1,7 @@
 # OnePiece조 일정
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EC%B2%9C%EC%84%B1%EC%A4%80-%EC%9D%BC%EC%A0%95">천성준 일정</a><br>
-* <a href="https://github.com/Chunsjun/OnePiece/wiki/%EA%B3%A0%EC%8A%B9%EC%9A%B0-%EC%9D%BC%EC%A0%95">고승우 일정</a>
-* 
+* <a href="https://github.com/Chunsjun/OnePiece/wiki/%EA%B3%A0%EC%8A%B9%EC%9A%B0-%EC%9D%BC%EC%A0%95">고승우 일정</a><br>
+* <a href="https://github.com/Chunsjun/OnePiece/wiki/%EB%B0%B1%EC%A3%BC%ED%98%84-%EC%9D%BC%EC%A0%95">백주현 일정</a><br>
 * 
 * 
 * 
