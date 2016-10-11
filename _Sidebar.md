@@ -1,5 +1,5 @@
 # OnePiece조
-<h1 href="">HOME</h1>
+* <a href="">Home</a><br>
 <h2>팀원일정</h2>
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EC%B2%9C%EC%84%B1%EC%A4%80-%EC%9D%BC%EC%A0%95">천성준 일정</a><br>
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EA%B3%A0%EC%8A%B9%EC%9A%B0-%EC%9D%BC%EC%A0%95">고승우 일정</a><br>
