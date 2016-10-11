@@ -10,7 +10,7 @@
 <h2>정보공유</h2>
 * <a href="https://nolboo.kim/blog/2013/10/06/github-for-beginner/" target="_blank">GitHub 사용법</a><br>
 * 
-*
+* <a href="https://www.youtube.com/watch?v=gQpMDdJmbNs">아마존 창고짐꾼(감상)</a>
 <br> 
 <h2>이슈사항</h2>
 * 
