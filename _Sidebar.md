@@ -8,7 +8,7 @@
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EB%A3%A8%EC%B9%B4%EC%8A%A4-%EC%9D%BC%EC%A0%95">루카스 일정</a><br>
 * <a href="">한명결석임?</a><br>
 <h2>정보공유</h2>
-* <a href="https://nolboo.kim/blog/2013/10/06/github-for-beginner/">GitHub 사용법</a>
+* <a href="https://nolboo.kim/blog/2013/10/06/github-for-beginner/" target="_blank">GitHub 사용법</a><br>
 * 
 *
 <br> 
