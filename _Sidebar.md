@@ -1,1 +1,1 @@
-<a href="https://github.com/Chunsjun/OnePiece.wiki.git">위키</a>
+<a href="https://github.com/Chunsjun/OnePiece/wiki">위키</a>
