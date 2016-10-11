@@ -8,7 +8,7 @@
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EB%A3%A8%EC%B9%B4%EC%8A%A4-%EC%9D%BC%EC%A0%95">루카스 일정</a><br>
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EC%A1%B0%EB%82%98%EB%8B%A8-%EC%9D%BC%EC%A0%95">조나단 일정</a><br>
 <h2>정보공유</h2>
-* <a href="https://nolboo.kim/blog/2013/10/06/github-for-beginner/" target="_blank">GitHub 사용법</a><br>
+* <a href="https://nolboo.kim/blog/2013/10/06/github-for-beginner/" onclick="window.open">GitHub 사용법</a><br>
 * <a href="https://github.com/Chunsjun/OnePiece/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B0%8F-%EC%86%94%EB%A3%A8%EC%85%98%EC%9D%98-%EC%84%A0%EC%88%9C%ED%99%98%EC%9D%84-%EC%9D%B4%EB%81%84%EB%8A%94-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EC%9A%B4%EB%8F%99">서비스 & 오픈소스운동</a></br>
 * <a href="https://www.youtube.com/watch?v=gQpMDdJmbNs">아마존 창고짐꾼(감상)</a>
 <br> 
